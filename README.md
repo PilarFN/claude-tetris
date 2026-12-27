@@ -1,4 +1,4 @@
-# Tetris
+# Tetris y prueba de Pilar
 
 Implementación del clásico **Tetris** en JavaScript vanilla, usando HTML5 Canvas y CSS. Sin dependencias externas, sin frameworks, sin proceso de build: solo abrir y jugar.
 
